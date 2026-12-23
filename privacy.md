@@ -2,7 +2,7 @@
 
 Last updated: 23 December 2026
 
-Lumen Uploader is a private tool that uploads its owner's own videos to the owner's own YouTube channels. It uses YouTube API Services.
+Lumen Uploader is a private tool that uploads its owner's own videos to the owner's own YouTube channels. It uses YouTube API Services. By using it, you agree to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms). Google's handling of data is described in the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## What it accesses
 With the channel owner's permission, it can:
@@ -17,8 +17,11 @@ On the owner's own computer only: the sign-in token Google issues, the channel I
 ## Sharing
 Data is sent only to Google, to carry out uploads. It is not sold or shared with anyone else, and the tool has no advertising, analytics or cookies.
 
-## Deleting data and removing access
-Delete the tool's local settings folder to remove the stored token and channel ID. Remove the tool's access at any time at https://myaccount.google.com/permissions
+## Keeping and deleting data
+The sign-in token and channel ID are kept only while the tool is in use. The owner can delete them at any time by deleting the tool's local settings folder, and deletes them within 7 days of removing the tool's access or deciding to stop using it. The record of the owner's own uploads is kept on the owner's computer to prevent duplicate uploads and can be deleted at any time. Deletion requests can be sent to the contact address below and are handled within 7 days.
+
+## Removing access
+Revoke the tool's access at any time on the Google security settings page: https://myaccount.google.com/permissions
 
 ## Related terms
 - YouTube Terms of Service: https://www.youtube.com/t/terms
